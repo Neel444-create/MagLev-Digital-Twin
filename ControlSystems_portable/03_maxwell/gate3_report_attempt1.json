@@ -1,0 +1,45 @@
+{
+  "criteria": "force change <2%, torque change <5% (vector norms, relative to base); mesh halving 5mm->2.5mm initial length, air padding 150mm->300mm",
+  "cases": {
+    "1": {
+      "mesh_half": {
+        "dF_pct": 4.748979420401662,
+        "dT_pct": 1.3409982259173014,
+        "pass": false
+      },
+      "pad_double": {
+        "dF_pct": 3.6185501890766254,
+        "dT_pct": 1.520452913039582,
+        "pass": false
+      },
+      "reaction_check_base_pct": 3.9038736904091706
+    },
+    "2": {
+      "mesh_half": {
+        "dF_pct": 4.733938679065595,
+        "dT_pct": 0.9253537256500284,
+        "pass": false
+      },
+      "pad_double": {
+        "dF_pct": 2.193123299944446,
+        "dT_pct": 0.625336579788164,
+        "pass": false
+      },
+      "reaction_check_base_pct": 1.9125033069691681
+    },
+    "3": {
+      "mesh_half": {
+        "dF_pct": 2.7212373703341344,
+        "dT_pct": 0.41432613099198906,
+        "pass": false
+      },
+      "pad_double": {
+        "dF_pct": 1.6006463358254706,
+        "dT_pct": 0.8137398118440725,
+        "pass": true
+      },
+      "reaction_check_base_pct": 1.2869092696707838
+    }
+  },
+  "convergence_pass": false
+}

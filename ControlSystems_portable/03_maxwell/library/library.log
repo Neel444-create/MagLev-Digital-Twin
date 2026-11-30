@@ -1,0 +1,25 @@
+start Mon Nov  2 18:42:11 2026
+18:42:12 setup relaxed to 1% / 6 passes; 11 cases
+18:43:39 coil1 solved ok=True in 84 s
+18:43:40 coil1 exported -> C:\My Files\Control Systems\03_maxwell\library\coil1.fld (2040881)
+18:45:02 mag_z26_ry0 solved ok=True in 80 s
+18:45:04 mag_z26_ry0 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z26_ry0.fld (2037022)
+18:46:15 mag_z26_ry3 solved ok=True in 69 s
+18:46:16 mag_z26_ry3 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z26_ry3.fld (2036725)
+18:47:21 mag_z20_ry0 solved ok=True in 64 s
+18:47:22 mag_z20_ry0 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z20_ry0.fld (2036912)
+18:48:27 mag_z20_ry3 solved ok=True in 64 s
+18:48:28 mag_z20_ry3 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z20_ry3.fld (2036636)
+18:49:33 mag_z23_ry0 solved ok=True in 64 s
+18:49:35 mag_z23_ry0 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z23_ry0.fld (2036967)
+18:50:42 mag_z23_ry3 solved ok=True in 66 s
+18:50:43 mag_z23_ry3 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z23_ry3.fld (2036600)
+18:51:51 mag_z29_ry0 solved ok=True in 67 s
+18:51:52 mag_z29_ry0 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z29_ry0.fld (2037067)
+18:52:59 mag_z29_ry3 solved ok=True in 66 s
+18:53:00 mag_z29_ry3 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z29_ry3.fld (2036812)
+18:54:07 mag_z32_ry0 solved ok=True in 65 s
+18:54:07 mag_z32_ry0 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z32_ry0.fld (2037233)
+18:55:15 mag_z32_ry3 solved ok=True in 66 s
+18:55:16 mag_z32_ry3 exported -> C:\My Files\Control Systems\03_maxwell\library\mag_z32_ry3.fld (2036909)
+18:55:17 ALL DONE

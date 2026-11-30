@@ -1,0 +1,4 @@
+case_id,x_mm,y_mm,z_mm,Fx_N,Fy_N,Fz_N,note
+1,0,0,26,-0.1766548630705616,-1.9949319973733282e-17,0.09177519461653413,"filament/sheet-current model, coil1 +1A, mu_r of magnet ignored; independent of AEDT"
+2,0,0,18,-0.3593548848486293,-2.688821387764051e-17,0.06049746647994496,"filament/sheet-current model, coil1 +1A, mu_r of magnet ignored; independent of AEDT"
+3,6,6,26,-0.1845843649395854,0.07910758497410803,0.18176044893697024,"filament/sheet-current model, coil1 +1A, mu_r of magnet ignored; independent of AEDT"

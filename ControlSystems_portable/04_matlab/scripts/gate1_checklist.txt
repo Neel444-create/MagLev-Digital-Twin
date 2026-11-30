@@ -1,0 +1,13 @@
+PRE-FUSION GATE-1 ACCEPTANCE CHECKLIST
+[ ] Correct config path and SI units verified.
+[ ] Coil-centre reference plane and coil/magnet polarity verified.
+[ ] At equilibrium: Fz=Mg; Fx,Fy,Tx,Ty approximately zero.
+[ ] I0 <= 0.5*Imax.
+[ ] 5-DOF wrench Jacobian signs physically inspected.
+[ ] Scaled controllability rank is 10/10.
+[ ] Physical Hall-sensor observability tested using candidate sensor locations and field map.
+[ ] pmax*Td <= 0.15 using credible current-loop, filter and delay values.
+[ ] Nonlinear recovery from +/-5 mm and +/-3 degrees works without saturation runaway.
+[ ] Geometry sweep has feasible candidates.
+[ ] Unresolved assumptions/blockers documented.
+[ ] Only then proceed to Fusion 360 Gate 2.

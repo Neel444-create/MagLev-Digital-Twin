@@ -1,0 +1,43 @@
+2026-10-30 12:21:18 start
+2026-10-30 12:21:47 solved base|1 Fx,Fy,Fz = -0.174578054088793 0.00400372471739791 0.0837422321868635 passes 8.0 tets 229917.0 sec 21.1
+2026-10-30 12:26:59 solved base|2 Fx,Fy,Fz = -0.349341987087786 -0.000497519293491557 0.052323005386508 passes 8.0 tets 226192.0 sec 305.8
+2026-10-30 12:30:26 solved base|3 Fx,Fy,Fz = -0.183350773102957 0.0767127382448724 0.178318872604316 passes 7.0 tets 182785.0 sec 202.3
+2026-10-30 12:38:05 solved mesh_half|1 Fx,Fy,Fz = -0.170358798468751 -0.00288997184477535 0.0793533790100017 passes 4.0 tets 393595.0 sec 451.0
+2026-10-30 12:45:37 solved mesh_half|2 Fx,Fy,Fz = -0.354938712527021 -0.00162410080103324 0.0680404048589655 passes 4.0 tets 389164.0 sec 445.7
+2026-10-30 12:53:02 solved mesh_half|3 Fx,Fy,Fz = -0.178771990836853 0.0805178279811153 0.182484760299102 passes 4.0 tets 394360.0 sec 438.5
+2026-10-30 12:53:04 region recreated, pad = 300 name = Region
+2026-10-30 12:57:28 solved pad_double|1 Fx,Fy,Fz = -0.172033792489799 0.00140514937858497 0.0897326009895815 passes 8.0 tets 232156.0 sec 259.0
+2026-10-30 13:01:50 solved pad_double|2 Fx,Fy,Fz = -0.351026703697961 -0.00184021727330251 0.0597644014880772 passes 8.0 tets 224742.0 sec 255.1
+2026-10-30 13:06:13 solved pad_double|3 Fx,Fy,Fz = -0.182136973587035 0.0779591791814657 0.174414949199083 passes 8.0 tets 227097.0 sec 257.6
+2026-10-30 13:06:13 region recreated, pad = 150 name = Region
+2026-10-30 13:06:13 GATE {"criteria": "force change <2%, torque change <5% (vector norms, relative to base); mesh halving 5mm->2.5mm initial length, air padding 150mm->300mm", "cases": {"1": {"mesh_half": {"dF_pct": 4.748979420401662, "dT_pct": 1.3409982259173014, "pass": false}, "pad_double": {"dF_pct": 3.6185501890766254, "dT_pct": 1.520452913039582, "pass": false}, "reaction_check_base_pct": 3.9038736904091706}, "2": {"mesh_half": {"dF_pct": 4.733938679065595, "dT_pct": 0.9253537256500284, "pass": false}, "pad_double": {"dF_pct": 2.193123299944446, "dT_pct": 0.625336579788164, "pass": false}, "reaction_check_base_pct": 1.9125033069691681}, "3": {"mesh_half": {"dF_pct": 2.7212373703341344, "dT_pct": 0.41432613099198906, "pass": false}, "pad_double": {"dF_pct": 1.6006463358254706, "dT_pct": 0.8137398118440725, "pass": true}, "reaction_check_base_pct": 1.2869092696707838}}, "convergence_pass": false}
+2026-10-30 13:06:13 Gate 3 convergence FAILED or incomplete: DOE not started
+2026-10-30 13:27:47 start
+2026-10-30 13:27:52 region recreated, pad = 300 name = Region
+2026-10-30 13:27:53 region recreated, pad = 150 name = Region
+2026-10-30 13:27:53 GATE {"criteria": "force change <2%, torque change <5% (vector norms, relative to base); mesh halving 5mm->2.5mm initial length, air padding 150mm->300mm", "cases": {"1": {"mesh_half": {"dF_pct": 4.748979420401662, "dT_pct": 1.3409982259173014, "pass": false}, "pad_double": {"dF_pct": 3.6185501890766254, "dT_pct": 1.520452913039582, "pass": false}, "reaction_check_base_pct": 3.9038736904091706}, "2": {"mesh_half": {"dF_pct": 4.733938679065595, "dT_pct": 0.9253537256500284, "pass": false}, "pad_double": {"dF_pct": 2.193123299944446, "dT_pct": 0.625336579788164, "pass": false}, "reaction_check_base_pct": 1.9125033069691681}, "3": {"mesh_half": {"dF_pct": 2.7212373703341344, "dT_pct": 0.41432613099198906, "pass": false}, "pad_double": {"dF_pct": 1.6006463358254706, "dT_pct": 0.8137398118440725, "pass": true}, "reaction_check_base_pct": 1.2869092696707838}}, "convergence_pass": false}
+2026-10-30 13:28:58 Bz read failed: 1 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:28:58 Bz read failed: 2 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:28:59 Bz read failed: 3 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:28:59 Bz read failed: 4 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:28:59 DOE case 4 Fz -0.00921662223143026 sec 56.5
+2026-10-30 13:30:27 Bz read failed: 1 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:30:28 Bz read failed: 2 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:30:28 Bz read failed: 3 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:30:28 Bz read failed: 4 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:30:28 DOE case 5 Fz 0.121129631796918 sec 81.5
+2026-10-30 13:31:23 Bz read failed: 1 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:31:23 Bz read failed: 2 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:31:23 Bz read failed: 3 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:31:24 Bz read failed: 4 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:31:24 DOE case 6 Fz 0.0139858740923377 sec 47.7
+2026-10-30 13:32:38 Bz read failed: 1 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:32:39 Bz read failed: 2 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:32:39 Bz read failed: 3 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:32:39 Bz read failed: 4 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:32:40 DOE case 7 Fz 0.0531234008479037 sec 69.4
+2026-10-30 13:34:00 Bz read failed: 1 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:34:00 Bz read failed: 2 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:34:00 Bz read failed: 3 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:34:01 Bz read failed: 4 'bool' object has no attribute 'get_expression_data'
+2026-10-30 13:34:01 DOE case 8 Fz 0.0608997169676993 sec 74.1

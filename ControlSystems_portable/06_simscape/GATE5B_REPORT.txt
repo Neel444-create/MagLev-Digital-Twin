@@ -1,0 +1,1 @@
+Gate 5b show.slx vs plant.slx (ode23t, 3-DOF bearing joint, CAD STEP parts). max diff as % of peak: z 0.12, ry 0.18, rx 0.18 (limit 2)

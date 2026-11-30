@@ -1,0 +1,16 @@
+component,mass_kg,com_x_m,com_y_m,com_z_m,Ixx_kgm2,Iyy_kgm2,Izz_kgm2,Ixy_kgm2,Iyz_kgm2,Ixz_kgm2,frame_check_rel_err,status
+Magnet,0.04712389,-0.00000000,0.00000000,0.02600000,2.748894e-06,2.748893e-06,2.356194e-06,6.661338e-22,0.000000e+00,-7.993606e-22,1.18e-11,CAD-computed about COM in world axes; density 7500 kg/m3 ASSUMED
+Base,0.04020449,-0.00000000,0.00000000,-0.02900000,2.172873e-05,2.172873e-05,4.321623e-05,-1.205080e-20,6.025402e-21,7.567002e-18,2.33e-12,CAD-computed about COM in world axes; ABS placeholder; not validated
+Former_1,0.00072846,0.02000000,0.00000000,-0.02141429,5.966263e-08,5.966263e-08,4.233114e-08,-7.499581e-33,-7.560333e-23,-3.747697e-18,4.31e-11,CAD-computed about COM in world axes; ABS placeholder; not validated
+Former_2,0.00072846,-0.00000000,0.02000000,-0.02141429,5.966263e-08,5.966263e-08,4.233114e-08,-1.009742e-32,-8.673617e-23,-3.747667e-18,9.53e-12,CAD-computed about COM in world axes; ABS placeholder; not validated
+Former_3,0.00072846,-0.02000000,0.00000000,-0.02141429,5.966263e-08,5.966263e-08,4.233114e-08,-7.499590e-33,-7.560333e-23,-3.747653e-18,6.55e-11,CAD-computed about COM in world axes; ABS placeholder; not validated
+Former_4,0.00072846,-0.00000000,-0.02000000,-0.02141429,5.966263e-08,5.966263e-08,4.233114e-08,-5.048710e-33,-4.336809e-23,-3.747667e-18,4.31e-11,CAD-computed about COM in world axes; ABS placeholder; not validated
+Sensor_1,0.00052033,0.01414214,0.01414214,-0.01350000,2.791334e-08,2.791334e-08,1.626020e-09,0.000000e+00,0.000000e+00,2.168404e-23,3.66e-09,CAD-computed about COM in world axes; ABS placeholder; not validated
+Sensor_2,0.00052033,-0.01414214,0.01414214,-0.01350000,2.791334e-08,2.791334e-08,1.626020e-09,0.000000e+00,0.000000e+00,0.000000e+00,7.55e-16,CAD-computed about COM in world axes; ABS placeholder; not validated
+Sensor_3,0.00052033,-0.01414214,-0.01414214,-0.01350000,2.791334e-08,2.791334e-08,1.626020e-09,0.000000e+00,0.000000e+00,0.000000e+00,7.55e-16,CAD-computed about COM in world axes; ABS placeholder; not validated
+Sensor_4,0.00052033,0.01414214,-0.01414214,-0.01350000,2.791334e-08,2.791334e-08,1.626020e-09,0.000000e+00,0.000000e+00,2.168404e-23,3.66e-09,CAD-computed about COM in world axes; ABS placeholder; not validated
+Jig,0.01278343,-0.01713619,0.00000000,0.02027367,4.614014e-06,1.140170e-05,8.316678e-06,2.156948e-22,-1.485738e-21,-2.607284e-06,5.70e-17,CAD-computed about COM in world axes; ABS placeholder; not validated
+Winding_1,N/A,0.02000000,0.00000000,-0.01250000,N/A,N/A,N/A,N/A,N/A,N/A,N/A,geometric centroid of provisional envelope only; effective density unspecified
+Winding_2,N/A,-0.00000000,0.02000000,-0.01250000,N/A,N/A,N/A,N/A,N/A,N/A,N/A,geometric centroid of provisional envelope only; effective density unspecified
+Winding_3,N/A,-0.02000000,0.00000000,-0.01250000,N/A,N/A,N/A,N/A,N/A,N/A,N/A,geometric centroid of provisional envelope only; effective density unspecified
+Winding_4,N/A,-0.00000000,-0.02000000,-0.01250000,N/A,N/A,N/A,N/A,N/A,N/A,N/A,geometric centroid of provisional envelope only; effective density unspecified

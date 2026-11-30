@@ -1,0 +1,54 @@
+{
+ "note": "FINAL 3-DOF (z, rx, ry) settlement. Corrects fit_3dof_v2.json, which assumed a 10 mm tall magnet; Maxwell and CAD magnet is 20 mm tall (bbox z 16 to 36 mm at pz=26).",
+ "status": "preliminary_not_hardware_validated; valid for z 18-34 mm, tilts to 3 deg, x,y,yaw locked",
+ "M_kg": 0.0471238898,
+ "Jt_kgm2": 2.7488935719e-06,
+ "weight_N": 0.462285359,
+ "z0_m": 0.026,
+ "Fz_all4_per_A_at_z0_N": 0.357531531,
+ "I0_A": 1.29299,
+ "Kzz_N_per_m_at_I0": -7.0,
+ "heave_pole_rad_s": 12.2,
+ "Ktheta_Nm_per_rad_at_I0": 0.01224,
+ "tilt_pole_rad_s": 66.7,
+ "kt_y_Nm_per_A_coils13": 0.004573,
+ "kt_x_Nm_per_A_coils24": -0.004533,
+ "lateral_force_per_A_diff_pair_N": [
+  -0.3477,
+  -0.3436
+ ],
+ "Td_s": 0.00185,
+ "tilt_pmax_Td": 0.123,
+ "winding": {
+  "turns": 1053,
+  "J_I0_A_per_mm2": 9.2,
+  "R_ohm_est": 6.5,
+  "P_I0_W_per_coil_est": 10.9,
+  "cooling": "forced air plus thermal cutoff required"
+ },
+ "caveats": [
+  "Heave slope near the force peak (about 25 mm) is small and uncertain; Kzz -7 N/m is a cubic-fit value.",
+  "Tilt and torque gains are from z=26 mm only.",
+  "FEM force mesh sensitivity 1.6-4.7% (Gate 3 not strictly met)."
+ ],
+ "controller": {
+  "Ts_s": 0.0005,
+  "z": {
+   "Kp_A_per_m": 225.702,
+   "Kd_A_s_per_m": 12.408
+  },
+  "ty": {
+   "Kp_A_per_rad": 5.64,
+   "Kd_A_s_per_rad": 0.11893
+  },
+  "tx": {
+   "Kp_A_per_rad": -5.683,
+   "Kd_A_s_per_rad": -0.11941
+  },
+  "margins": {
+   "z": "GM 26/15.6 dB, extra-delay margin 12 ms",
+   "tilt": "GM 6.4/14.4 dB, extra-delay margin 5 ms (need >= 3.7 ms)"
+  },
+  "design_model": "per-channel discrete LQR, current lag 1 ms, 1-sample command delay; ideal pose/rate feedback; no observer/Hall model"
+ }
+}

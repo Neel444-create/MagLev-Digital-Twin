@@ -1,0 +1,46 @@
+{
+ "project": "MagLev Digital Twin",
+ "version": "0.3.0-3dof-final",
+ "status": "preliminary_3dof_candidate_not_hardware_validated",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "current": "A",
+  "force": "N",
+  "inertia": "kg*m^2"
+ },
+ "physics": {
+  "gravity_m_s2": 9.81,
+  "mu0_H_m": 1.256637061435917e-06
+ },
+ "geometry": {
+  "array_radius_m": 0.02,
+  "nominal_height_m": 0.026,
+  "magnet_radius_m": 0.01,
+  "magnet_height_m": 0.02,
+  "coil_effective_radius_m": 0.00909,
+  "coil_effective_center_below_top_m": 0.0125
+ },
+ "magnet": {
+  "remanence_T": 1.2,
+  "density_kg_m3": 7500,
+  "mass_kg": 0.0471238898,
+  "transverse_inertia_kgm2": 2.7488935719e-06
+ },
+ "coils": {
+  "turns_per_coil": 1053,
+  "screening_current_limit_A": 5.0,
+  "equilibrium_current_A": 1.29299
+ },
+ "control": {
+  "sample_time_s": 0.0005
+ },
+ "dof": "3-DOF z, rx, ry; x, y, yaw locked by guide",
+ "plant_3dof": {
+  "Fz_all4_per_A_at_z0_N": 0.357531531,
+  "Kzz_N_per_m_at_I0": -7.0,
+  "Ktheta_Nm_per_rad_at_I0": 0.01224,
+  "kt_y_Nm_per_A_coils13": 0.004573,
+  "kt_x_Nm_per_A_coils24": -0.004533
+ }
+}

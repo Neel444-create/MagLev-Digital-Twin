@@ -1,0 +1,535 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000010, day=000000000030, hour=000000000015, min=000000000017, sec=000000000045)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000022487, lin=000000000506, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock4'
+	ProductName=''
+	CircuitName='Maxwell3DDesign1'
+	VersionID=182
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=254
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='I1=\'0A\' I2=\'1A\' I3=\'0A\' I4=\'-1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=240)
+		Map(V='I1=\'1A\' I2=\'0A\' I3=\'-1A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=239)
+		Map(V='I1=\'1A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=221)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'22mm\' rx=\'0deg\' ry=\'0deg\'', ID=234)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=119)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'3deg\'', ID=238)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'3deg\' ry=\'0deg\'', ID=237)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'30mm\' rx=\'0deg\' ry=\'0deg\'', ID=235)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'34mm\' rx=\'0deg\' ry=\'0deg\'', ID=236)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		M(VID=119, Ver=182, Dir='DV119_V182.imesh/')
+		M(VID=234, Ver=182, Dir='DV234_V182.imesh/')
+		M(VID=235, Ver=182, Dir='DV235_V182.imesh/')
+		M(VID=236, Ver=182, Dir='DV236_V182.imesh/')
+		M(VID=237, Ver=182, Dir='DV237_V182.imesh/')
+		M(VID=238, Ver=182, Dir='DV238_V182.imesh/')
+		M(VID=239, Ver=182, Dir='DV239_V182.imesh/')
+		M(VID=240, Ver=182, Dir='DV240_V182.imesh/')
+	$end 'InitialMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=119, Ver=182, Dir='DV119_MI0_V182.sd/')
+			MI(VID=234, Ver=182, Dir='DV234_MI0_V182.sd/')
+			MI(VID=235, Ver=182, Dir='DV235_MI0_V182.sd/')
+			MI(VID=236, Ver=182, Dir='DV236_MI0_V182.sd/')
+			MI(VID=237, Ver=182, Dir='DV237_MI0_V182.sd/')
+			MI(VID=238, Ver=182, Dir='DV238_MI0_V182.sd/')
+			MI(VID=239, Ver=182, Dir='DV239_MI0_V182.sd/')
+			MI(VID=240, Ver=182, Dir='DV240_MI0_V182.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock4'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock4'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'1A\\\' I3=\\\'0A\\\' I4=\\\'-1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock57'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'0A\\\' I3=\\\'-1A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock56'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'22mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock50'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock51'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock55'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'3deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock54'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'30mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock52'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'34mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock53'
+	'SolutionKey(SimSetup=43, Instance=\'SetupDefinition\', Solution=-1, VersionID=182)'='SolutionBlock27'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=44, VersionID=182)'='SolutionBlock25'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=45, VersionID=182)'='SolutionBlock26'
+$end 'BlockMapName'
+$begin 'SolutionBlock25'
+	SolutionName='AdaptivePass'
+	SolutionID=44
+	V=182
+	$begin 'States'
+		F(VID=119, Ver=182)
+		F(VID=234, Ver=182)
+		F(VID=235, Ver=182)
+		F(VID=236, Ver=182)
+		F(VID=237, Ver=182)
+		F(VID=238, Ver=182)
+		F(VID=239, Ver=182)
+		F(VID=240, Ver=182)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'PAR'
+		NextUniqueID=262
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=19
+			PAR(VID=119, Ver=19, File='DV119_SOL44_PAR0_V19.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL44_PAR0_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL44_PAR0_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL44_PAR0_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL44_PAR0_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL44_PAR0_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL44_PAR0_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL44_PAR0_V19.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=258
+			PAR(VID=240, Ver=258, File='DV240_SOL44_PAR1_V258.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			Ver=259
+			PAR(VID=240, Ver=259, File='DV240_SOL44_PAR2_V259.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			Ver=19
+			PAR(VID=119, Ver=19, File='DV119_SOL44_PAR3_V19.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL44_PAR3_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL44_PAR3_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL44_PAR3_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL44_PAR3_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL44_PAR3_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL44_PAR3_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL44_PAR3_V19.sd')
+		$end 'SubData'
+	$end 'PAR'
+	$begin 'PD'
+		NextUniqueID=55
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=43
+			PD(VID=119, Ver=43, File='DV119_SOL44_PD0_V43.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL44_PD0_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL44_PD0_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL44_PD0_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL44_PD0_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL44_PD0_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL44_PD0_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL44_PD0_V43.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=43
+			PD(VID=119, Ver=43, File='DV119_SOL44_PD1_V43.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL44_PD1_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL44_PD1_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL44_PD1_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL44_PD1_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL44_PD1_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL44_PD1_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL44_PD1_V43.sd')
+		$end 'SubData'
+	$end 'PD'
+	$begin 'NFSP'
+		$begin 'SubData'
+			ID=10
+			NFSP(VID=119, Ver=182, File='DV119_SOL44_NFSP10_V182.sd')
+			NFSP(VID=234, Ver=182, File='DV234_SOL44_NFSP10_V182.sd')
+			NFSP(VID=235, Ver=182, File='DV235_SOL44_NFSP10_V182.sd')
+			NFSP(VID=236, Ver=182, File='DV236_SOL44_NFSP10_V182.sd')
+			NFSP(VID=237, Ver=182, File='DV237_SOL44_NFSP10_V182.sd')
+			NFSP(VID=238, Ver=182, File='DV238_SOL44_NFSP10_V182.sd')
+			NFSP(VID=239, Ver=182, File='DV239_SOL44_NFSP10_V182.sd')
+			NFSP(VID=240, Ver=182, File='DV240_SOL44_NFSP10_V182.sd')
+		$end 'SubData'
+	$end 'NFSP'
+$end 'SolutionBlock25'
+$begin 'SolutionBlock26'
+	SolutionName='LastAdaptive'
+	SolutionID=45
+	V=182
+	$begin 'States'
+		F(VID=119, Ver=182)
+		F(VID=234, Ver=182)
+		F(VID=235, Ver=182)
+		F(VID=236, Ver=182)
+		F(VID=237, Ver=182)
+		F(VID=238, Ver=182)
+		F(VID=239, Ver=182)
+		F(VID=240, Ver=182)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'Fields'
+		IDDblMap(87, -1)
+		$begin 'DataMap'
+			VID=119
+			Ver=182
+			Field(DblID=87, Dir='DV119_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=234
+			Ver=182
+			Field(DblID=87, Dir='DV234_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=235
+			Ver=182
+			Field(DblID=87, Dir='DV235_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=236
+			Ver=182
+			Field(DblID=87, Dir='DV236_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=237
+			Ver=182
+			Field(DblID=87, Dir='DV237_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=238
+			Ver=182
+			Field(DblID=87, Dir='DV238_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=239
+			Ver=182
+			Field(DblID=87, Dir='DV239_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=240
+			Ver=182
+			Field(DblID=87, Dir='DV240_SOL45_V182.Field87/')
+		$end 'DataMap'
+	$end 'Fields'
+	$begin 'PAR'
+		NextUniqueID=262
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=19
+			PAR(VID=119, Ver=19, File='DV119_SOL45_PAR0_V19.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL45_PAR0_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL45_PAR0_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL45_PAR0_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL45_PAR0_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL45_PAR0_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL45_PAR0_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL45_PAR0_V19.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=258
+			PAR(VID=240, Ver=258, File='DV240_SOL45_PAR1_V258.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			Ver=259
+			PAR(VID=240, Ver=259, File='DV240_SOL45_PAR2_V259.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			Ver=19
+			PAR(VID=119, Ver=19, File='DV119_SOL45_PAR3_V19.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL45_PAR3_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL45_PAR3_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL45_PAR3_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL45_PAR3_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL45_PAR3_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL45_PAR3_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL45_PAR3_V19.sd')
+		$end 'SubData'
+	$end 'PAR'
+	$begin 'PD'
+		NextUniqueID=55
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=43
+			PD(VID=119, Ver=43, File='DV119_SOL45_PD0_V43.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL45_PD0_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL45_PD0_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL45_PD0_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL45_PD0_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL45_PD0_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL45_PD0_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL45_PD0_V43.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=43
+			PD(VID=119, Ver=43, File='DV119_SOL45_PD1_V43.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL45_PD1_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL45_PD1_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL45_PD1_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL45_PD1_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL45_PD1_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL45_PD1_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL45_PD1_V43.sd')
+		$end 'SubData'
+	$end 'PD'
+$end 'SolutionBlock26'
+$begin 'SolutionBlock27'
+	SimSetupID=43
+	SimSetupName='Setup1'
+	VersionID=182
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		IDDblMap(85, -1)
+		$begin 'DataMap'
+			VID=119
+			Ver=182
+			M(DblID=85, Dir='DV119_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=234
+			Ver=182
+			M(DblID=85, Dir='DV234_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=235
+			Ver=182
+			M(DblID=85, Dir='DV235_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=236
+			Ver=182
+			M(DblID=85, Dir='DV236_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=237
+			Ver=182
+			M(DblID=85, Dir='DV237_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=238
+			Ver=182
+			M(DblID=85, Dir='DV238_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=239
+			Ver=182
+			M(DblID=85, Dir='DV239_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=240
+			Ver=182
+			M(DblID=85, Dir='DV240_S43_V182.cmesh85/')
+		$end 'DataMap'
+	$end 'CurrMeshes'
+	$begin 'MeshOps'
+		OPS(VID=119, Ver=182, ID=0)
+		OPS(VID=234, Ver=182, ID=0)
+		OPS(VID=235, Ver=182, ID=0)
+		OPS(VID=236, Ver=182, ID=0)
+		OPS(VID=237, Ver=182, ID=0)
+		OPS(VID=238, Ver=182, ID=0)
+		OPS(VID=239, Ver=182, ID=0)
+		OPS(VID=240, Ver=182, ID=0)
+	$end 'MeshOps'
+	$begin 'LastPassNumbers'
+		LP(VID=119, Ver=182, P=7)
+		LP(VID=234, Ver=182, P=8)
+		LP(VID=235, Ver=182, P=7)
+		LP(VID=236, Ver=182, P=8)
+		LP(VID=237, Ver=182, P=7)
+		LP(VID=238, Ver=182, P=8)
+		LP(VID=239, Ver=182, P=7)
+		LP(VID=240, Ver=182, P=8)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=119, Ver=182, File='DV119_S43_V182.profile')
+		P(VID=234, Ver=182, File='DV234_S43_V182.profile')
+		P(VID=235, Ver=182, File='DV235_S43_V182.profile')
+		P(VID=236, Ver=182, File='DV236_S43_V182.profile')
+		P(VID=237, Ver=182, File='DV237_S43_V182.profile')
+		P(VID=238, Ver=182, File='DV238_S43_V182.profile')
+		P(VID=239, Ver=182, File='DV239_S43_V182.profile')
+		P(VID=240, Ver=182, File='DV240_S43_V182.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=119, Ver=182, Dir='DV119_S43_MI0_V182.sd/')
+			MI(VID=234, Ver=182, Dir='DV234_S43_MI0_V182.sd/')
+			MI(VID=235, Ver=182, Dir='DV235_S43_MI0_V182.sd/')
+			MI(VID=236, Ver=182, Dir='DV236_S43_MI0_V182.sd/')
+			MI(VID=237, Ver=182, Dir='DV237_S43_MI0_V182.sd/')
+			MI(VID=238, Ver=182, Dir='DV238_S43_MI0_V182.sd/')
+			MI(VID=239, Ver=182, Dir='DV239_S43_MI0_V182.sd/')
+			MI(VID=240, Ver=182, Dir='DV240_S43_MI0_V182.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock27'
+$begin 'SolutionBlock50'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36023, de_ee='(1.4857, N/A)', p=1, te=1.292600052832638, ee=1.485650426860869)
+	c(tet=46838, de=0.567479167642403, de_ee='(0.47413, 0.56748)', p=2, te=1.299935288853398, ee=0.4741346028205483)
+	c(tet=60894, de=0.318773868511541, de_ee='(0.22767, 0.31877)', p=3, te=1.304079142861823, ee=0.2276716427415937)
+	c(tet=79167, de=0.2958028166173594, de_ee='(0.117, 0.2958)', p=4, te=1.307936645697327, ee=0.116999365065721)
+	c(tet=102923, de=0.307533778282548, de_ee='(0.067775, 0.30753)', p=5, te=1.311958992681382, ee=0.06777537693488167)
+	c(tet=133808, de=0.2237881637909682, de_ee='(0.037432, 0.22379)', p=6, te=1.314895001620795, ee=0.03743237188407518)
+	c(tet=173959, de=0.1147294866959, de_ee='(0.022539, 0.11473)', p=7, te=1.316403573906744, ee=0.0225394639677287)
+	c(tet=226155, de=0.0314629399666865, de_ee='(0.013756, 0.031463)', p=8, te=1.316817753172922, ee=0.01375647628348251)
+$end 'SolutionBlock50'
+$begin 'SolutionBlock51'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36623, de_ee='(1.5715, N/A)', p=1, te=1.297168750980233, ee=1.571531792767279)
+	c(tet=47616, de=0.4882828206175806, de_ee='(0.49126, 0.48828)', p=2, te=1.303502603145689, ee=0.4912590653154625)
+	c(tet=61907, de=0.236463815832477, de_ee='(0.25067, 0.23646)', p=3, te=1.306584915140563, ee=0.2506690861829737)
+	c(tet=80487, de=0.195448496157962, de_ee='(0.12345, 0.19545)', p=4, te=1.309138615708232, ee=0.1234483904081944)
+	c(tet=104641, de=0.2984920135051071, de_ee='(0.067779, 0.29849)', p=5, te=1.313046289921832, ee=0.06777904043318332)
+	c(tet=136039, de=0.2390212135178985, de_ee='(0.038857, 0.23902)', p=6, te=1.316184749098055, ee=0.0388571334978062)
+	c(tet=176857, de=0.08833578160822853, de_ee='(0.022866, 0.088336)', p=7, te=1.317347411183579, ee=0.02286609101655901)
+$end 'SolutionBlock51'
+$begin 'SolutionBlock52'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36599, de_ee='(1.7293, N/A)', p=1, te=1.293928206933685, ee=1.72926185426507)
+	c(tet=47584, de=0.6597840279299378, de_ee='(0.47399, 0.65978)', p=2, te=1.302465338575914, ee=0.4739949313280403)
+	c(tet=61862, de=0.1802852610330945, de_ee='(0.22808, 0.18029)', p=3, te=1.304813491611431, ee=0.2280791903379241)
+	c(tet=80428, de=0.265492896247571, de_ee='(0.11771, 0.26549)', p=4, te=1.308277678740939, ee=0.117714531087477)
+	c(tet=104566, de=0.2981529289605579, de_ee='(0.066623, 0.29815)', p=5, te=1.312178346959043, ee=0.06662337954656497)
+	c(tet=135944, de=0.2495291822930143, de_ee='(0.037534, 0.24953)', p=6, te=1.315452614858436, ee=0.03753425186853522)
+	c(tet=176730, de=0.0909082232559178, de_ee='(0.022729, 0.090908)', p=7, te=1.316648469458377, ee=0.02272892203536938)
+$end 'SolutionBlock52'
+$begin 'SolutionBlock53'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=37152, de_ee='(1.3476, N/A)', p=1, te=1.294055345050663, ee=1.347575469418923)
+	c(tet=48303, de=0.5362511909438951, de_ee='(0.47371, 0.53625)', p=2, te=1.30099473224997, ee=0.4737058202968961)
+	c(tet=62802, de=0.230862614407059, de_ee='(0.21625, 0.23086)', p=3, te=1.303998242702141, ee=0.2162454938571106)
+	c(tet=81647, de=0.2774674823381619, de_ee='(0.11693, 0.27747)', p=4, te=1.3076164137959, ee=0.1169310206401973)
+	c(tet=106148, de=0.3141230614061968, de_ee='(0.064554, 0.31412)', p=5, te=1.311723938506366, ee=0.06455392733851917)
+	c(tet=138001, de=0.2570512192173819, de_ee='(0.038073, 0.25705)', p=6, te=1.315095740883063, ee=0.03807256645423644)
+	c(tet=179406, de=0.1212534921725679, de_ee='(0.022641, 0.12125)', p=7, te=1.316690340394296, ee=0.02264143863146245)
+	c(tet=233233, de=0.03970513112372174, de_ee='(0.013739, 0.039705)', p=8, te=1.317213134020443, ee=0.01373911811127557)
+$end 'SolutionBlock53'
+$begin 'SolutionBlock54'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36685, de_ee='(1.643, N/A)', p=1, te=1.294520337691738, ee=1.642981972498659)
+	c(tet=47696, de=0.5237954303476174, de_ee='(0.47382, 0.5238)', p=2, te=1.301300976065488, ee=0.4738202811044916)
+	c(tet=62015, de=0.2313939439430425, de_ee='(0.23121, 0.23139)', p=3, te=1.304312107716575, ee=0.2312120654887511)
+	c(tet=80626, de=0.2417730454717795, de_ee='(0.11535, 0.24177)', p=4, te=1.307465582821859, ee=0.115352742993426)
+	c(tet=104821, de=0.3476038589466065, de_ee='(0.067983, 0.3476)', p=5, te=1.312010383642146, ee=0.06798344369802325)
+	c(tet=136274, de=0.2906156552471948, de_ee='(0.037872, 0.29062)', p=6, te=1.315823291215479, ee=0.03787239361731037)
+	c(tet=177159, de=0.08728593237303475, de_ee='(0.022673, 0.087286)', p=7, te=1.316971819843598, ee=0.02267303289094963)
+$end 'SolutionBlock54'
+$begin 'SolutionBlock55'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36863, de_ee='(1.5027, N/A)', p=1, te=1.296852450549563, ee=1.502674297347862)
+	c(tet=47929, de=0.4724762801278198, de_ee='(0.44154, 0.47248)', p=2, te=1.302979770766666, ee=0.4415390037049546)
+	c(tet=62316, de=0.1753540980522136, de_ee='(0.22373, 0.17535)', p=3, te=1.305264599191497, ee=0.2237277685952943)
+	c(tet=81021, de=0.2117689528421383, de_ee='(0.11689, 0.21177)', p=4, te=1.308028744365024, ee=0.1168930278905797)
+	c(tet=105333, de=0.3022578862589719, de_ee='(0.068056, 0.30226)', p=5, te=1.311982364399401, ee=0.06805628905603747)
+	c(tet=136939, de=0.2719670728660447, de_ee='(0.038672, 0.27197)', p=6, te=1.315550524432377, ee=0.03867227651859696)
+	c(tet=178028, de=0.125894592216509, de_ee='(0.022374, 0.12589)', p=7, te=1.317206731400513, ee=0.02237448682553469)
+	c(tet=231443, de=0.009575274970300477, de_ee='(0.013635, 0.0095753)', p=8, te=1.317332857566972, ee=0.01363526484737058)
+$end 'SolutionBlock55'
+$begin 'SolutionBlock56'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36623, de_ee='(1.5756, N/A)', p=1, te=1.293892637637817, ee=1.575641645304535)
+	c(tet=47617, de=0.4943978497051334, de_ee='(0.49158, 0.4944)', p=2, te=1.300289615015791, ee=0.4915805794881256)
+	c(tet=61907, de=0.2402044742779567, de_ee='(0.24857, 0.2402)', p=3, te=1.303412968849631, ee=0.2485675257865819)
+	c(tet=80484, de=0.2120727357543694, de_ee='(0.12178, 0.21207)', p=4, te=1.306177152390847, ee=0.1217782057321281)
+	c(tet=104635, de=0.2976142336995903, de_ee='(0.064448, 0.29761)', p=5, te=1.310064521513695, ee=0.06444843709611001)
+	c(tet=136034, de=0.2336357590564564, de_ee='(0.036275, 0.23364)', p=6, te=1.313125300702662, ee=0.03627531080922405)
+	c(tet=176852, de=0.06831209396095961, de_ee='(0.021743, 0.068312)', p=7, te=1.314022324091904, ee=0.02174299387241147)
+$end 'SolutionBlock56'
+$begin 'SolutionBlock57'
+	ConvSetupName='ms'
+	MaxPasses='8'
+	MinPasses='3'
+	ConvTarget='(0.1, 0.1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tet=36623, de_ee='(1.5779, N/A)', p=1, te=1.293891521694637, ee=1.577928260844504)
+	c(tet=47614, de=0.4939960060852643, de_ee='(0.49144, 0.494)', p=2, te=1.300283294134884, ee=0.4914363936640585)
+	c(tet=61905, de=0.2501957676044376, de_ee='(0.24228, 0.2502)', p=3, te=1.303536547903677, ee=0.2422792821183705)
+	c(tet=80479, de=0.1908923550193182, de_ee='(0.11534, 0.19089)', p=4, te=1.306024899518508, ee=0.1153399170758012)
+	c(tet=104628, de=0.2737219311347387, de_ee='(0.065013, 0.27372)', p=5, te=1.309599776094571, ee=0.06501265958555491)
+	c(tet=136025, de=0.2131051139372184, de_ee='(0.036656, 0.21311)', p=6, te=1.312390600189538, ee=0.03665622048609189)
+	c(tet=176837, de=0.1279975872724353, de_ee='(0.021597, 0.128)', p=7, te=1.314070428493371, ee=0.02159666410487372)
+	c(tet=229899, de=0.02121812918285069, de_ee='(0.013289, 0.021218)', p=8, te=1.314349249654443, ee=0.01328875539896684)
+$end 'SolutionBlock57'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock50(pos=14280, lin=382, lvl=0)
+		SolutionBlock51(pos=15357, lin=398, lvl=0)
+		SolutionBlock52(pos=16325, lin=413, lvl=0)
+		SolutionBlock53(pos=17292, lin=428, lvl=0)
+		SolutionBlock54(pos=18377, lin=444, lvl=0)
+		SolutionBlock55(pos=19344, lin=459, lvl=0)
+		SolutionBlock56(pos=20434, lin=475, lvl=0)
+		SolutionBlock57(pos=21403, lin=490, lvl=0)
+		SolutionBlock25(pos=4756, lin=60, lvl=0)
+		SolutionBlock26(pos=8075, lin=160, lvl=0)
+		SolutionBlock27(pos=11764, lin=290, lvl=0)
+		SolutionBlock4(pos=370, lin=1, lvl=0)
+		BlockMapName(pos=2589, lin=46, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=22487, lin=506, lvl=0)
+	$end '$index$'
+$end '$index$'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   

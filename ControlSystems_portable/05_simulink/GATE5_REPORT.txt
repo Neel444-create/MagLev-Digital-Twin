@@ -1,0 +1,11 @@
+GATE 5 plant + controller (3-DOF, z0 26 mm). Ideal pose/rate feedback, tauI 1 ms, 1-sample delay, clamp [0 3.0] A, integral action corner 4 rad/s (limit 0.3 A).
+z +3 mm          final z 0.001 mm ry 0.000 deg rx 0.000 deg | max z 3.00 mm | peak I 1.410 A min I 0.699 A | true
+z -3 mm          final z 0.001 mm ry 0.000 deg rx 0.000 deg | max z 3.00 mm | peak I 1.887 A min I 1.176 A | true
+ry +3 deg        final z 0.000 mm ry 0.000 deg rx 0.000 deg | max z 0.00 mm | peak I 1.589 A min I 0.997 A | true
+rx -3 deg        final z 0.000 mm ry 0.000 deg rx 0.000 deg | max z 0.00 mm | peak I 1.591 A min I 0.995 A | true
+combined         final z 0.001 mm ry 0.000 deg rx 0.000 deg | max z 2.00 mm | peak I 1.392 A min I 0.698 A | true
+Fz +10% weight   final z 0.002 mm ry 0.000 deg rx 0.000 deg | max z 0.44 mm | peak I 1.293 A min I 1.150 A | true
+Fz -10% weight   final z 0.002 mm ry 0.000 deg rx 0.000 deg | max z 0.44 mm | peak I 1.436 A min I 1.293 A | true
+Ty 3e-4 Nm       final z 0.000 mm ry 0.000 deg rx 0.000 deg | max z 0.00 mm | peak I 1.405 A min I 1.181 A | true
+ALL CASES PASS: 1
+Not validated: Hall sensor model, noise, quantisation, lateral/yaw, friction, hardware.

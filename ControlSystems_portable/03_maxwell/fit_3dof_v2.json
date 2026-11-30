@@ -1,0 +1,23 @@
+{
+ "note": "Fz_per_A is for all 4 coils at 1A; torque/force linear in current",
+ "M_kg": 0.02356194490192345,
+ "Jt_kgm2": 7.853981633974484e-07,
+ "z0_m": 0.026,
+ "Fz_poly_per_A_coeffs_z_m": [
+  -1669.6124274675512,
+  88.0605251736568,
+  -0.7979206200245241
+ ],
+ "Fz_fit_rmse_N": 0.013704315270668448,
+ "I0_A": 0.636765404873093,
+ "ki_z_N_per_A": 0.3629950335224881,
+ "kz_N_per_m": 0.7900214309495854,
+ "ktheta_x_Nm_per_rad_at_I0": 0.005960902539237314,
+ "ktheta_y_Nm_per_rad_at_I0": 0.006099775999615754,
+ "kt_y_Nm_per_A_from_coils13": 0.00457303561950939,
+ "kt_x_Nm_per_A_from_coils24": -0.00453325893901875,
+ "sanity_lateral_Fx_Fy_at_nominal_N": [
+  -0.00263294072899483,
+  0.00263745062613178
+ ]
+}

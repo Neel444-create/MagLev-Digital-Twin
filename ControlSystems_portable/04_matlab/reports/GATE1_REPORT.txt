@@ -1,0 +1,12 @@
+MAGLEV GATE 1 — PRELIMINARY POINT-DIPOLE SCREEN ONLY
+Configuration: C:\My Files\Control Systems\01_config\parameters.json
+Mass 0.04712389 kg; weight 0.46228536 N; Fz(Imax) 3.700715 N
+Ts 0.0005 s; assumed Td 0.00185 s
+I0 0.62458925 A; current fraction 0.12491785
+Controllability rank 10/10
+Ideal-pose observability rank 10/10; NOT physical sensor validation
+pmax*Td 0.14010923; target <=0.15
+Linear/controller screen: YES
+All 10 nonlinear offset cases recovered within limits: YES
+Physical validation complete: NO
+BLOCKERS: confirm magnet/coil polarity and reference plane; compare force/Jacobian signs against Maxwell; validate actual Hall sensor observability; measure driver/filter delay; validate nonlinear recovery with realistic current/voltage limits.

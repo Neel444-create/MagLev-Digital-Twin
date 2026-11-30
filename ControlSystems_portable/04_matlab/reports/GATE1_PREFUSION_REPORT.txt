@@ -1,0 +1,4 @@
+MAGLEV PRE-FUSION ANALYTICAL SCREEN
+Status: NO CANDIDATE PASSED. Do not advance to dimension-frozen CAD.
+Input configuration: C:\My Files\Control Systems\01_config\parameters.json
+Review prefusion_geometry_candidates.csv for failed checks.

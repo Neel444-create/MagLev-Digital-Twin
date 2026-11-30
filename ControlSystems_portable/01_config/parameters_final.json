@@ -1,0 +1,18 @@
+{
+  "project": "MagLev Digital Twin",
+  "version": "0.2.0-candidate",
+  "status": "preliminary_analytical_candidate_for_fusion_not_hardware_validated",
+  "units": {"length": "m", "mass": "kg", "current": "A", "force": "N", "inertia": "kg*m^2"},
+  "physics": {"gravity_m_s2": 9.81, "mu0_H_m": 1.256637061435917e-6},
+  "geometry": {
+    "array_radius_m": 0.02,
+    "nominal_height_m": 0.026,
+    "magnet_radius_m": 0.01,
+    "magnet_height_m": 0.02,
+    "coil_effective_radius_m": 0.00909,
+    "coil_effective_center_below_top_m": 0.0125
+  },
+  "magnet": {"remanence_T": 1.2, "density_kg_m3": 7500},
+  "coils": {"turns_per_coil": 1053, "screening_current_limit_A": 5.0},
+  "control": {"sample_time_s": 0.0005}
+}

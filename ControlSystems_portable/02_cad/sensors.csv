@@ -1,0 +1,5 @@
+sensor_id,x_m,y_m,z_m,axis_x,axis_y,axis_z,status
+Sensor_1,0.014142136,0.014142136,-0.0010,0,0,1,PROVISIONAL UNVALIDATED: marker top-face centre; sensing axis assumed +Z; observability and interference not validated
+Sensor_2,-0.014142136,0.014142136,-0.0010,0,0,1,PROVISIONAL UNVALIDATED: marker top-face centre; sensing axis assumed +Z; observability and interference not validated
+Sensor_3,-0.014142136,-0.014142136,-0.0010,0,0,1,PROVISIONAL UNVALIDATED: marker top-face centre; sensing axis assumed +Z; observability and interference not validated
+Sensor_4,0.014142136,-0.014142136,-0.0010,0,0,1,PROVISIONAL UNVALIDATED: marker top-face centre; sensing axis assumed +Z; observability and interference not validated

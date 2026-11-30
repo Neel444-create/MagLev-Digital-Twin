@@ -1,0 +1,4 @@
+*,px,py,pz,rx,ry,I1,I2,I3,I4
+1,0.0mm,0.0mm,26.0mm,0.0deg,0.0deg,1A,0A,0A,0A
+2,0.0mm,0.0mm,18.0mm,0.0deg,0.0deg,1A,0A,0A,0A
+3,6.0mm,6.0mm,26.0mm,0.0deg,0.0deg,1A,0A,0A,0A

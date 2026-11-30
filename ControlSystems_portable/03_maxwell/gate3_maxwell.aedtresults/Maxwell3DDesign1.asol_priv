@@ -1,0 +1,1200 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000011, day=000000000002, hour=000000000018, min=000000000040, sec=000000000009)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000000000, lin=000000000001, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock4'
+	ProductName=''
+	CircuitName='Maxwell3DDesign1'
+	VersionID=300
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=332
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'20mm\' rx=\'0deg\' ry=\'0deg\'', ID=324)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'20mm\' rx=\'0deg\' ry=\'3deg\'', ID=325)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'23mm\' rx=\'0deg\' ry=\'0deg\'', ID=326)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'23mm\' rx=\'0deg\' ry=\'3deg\'', ID=327)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=301)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'3deg\'', ID=323)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'29mm\' rx=\'0deg\' ry=\'0deg\'', ID=328)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'29mm\' rx=\'0deg\' ry=\'3deg\'', ID=329)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'32mm\' rx=\'0deg\' ry=\'0deg\'', ID=330)
+		Map(V='I1=\'0A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'32mm\' rx=\'0deg\' ry=\'3deg\'', ID=331)
+		Map(V='I1=\'0A\' I2=\'1A\' I3=\'0A\' I4=\'-1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=240)
+		Map(V='I1=\'1A\' I2=\'0A\' I3=\'-1A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=239)
+		Map(V='I1=\'1A\' I2=\'0A\' I3=\'0A\' I4=\'0A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=221)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'22mm\' rx=\'0deg\' ry=\'0deg\'', ID=234)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'0deg\'', ID=119)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'0deg\' ry=\'3deg\'', ID=238)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'26mm\' rx=\'3deg\' ry=\'0deg\'', ID=237)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'30mm\' rx=\'0deg\' ry=\'0deg\'', ID=235)
+		Map(V='I1=\'1A\' I2=\'1A\' I3=\'1A\' I4=\'1A\' px=\'0mm\' py=\'0mm\' pz=\'34mm\' rx=\'0deg\' ry=\'0deg\'', ID=236)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		Vmap(182, 254, 278, 291, 300, 314)
+		M(VID=119, Ver=182, Dir='DV119_V182.imesh/')
+		M(VID=221, Ver=278, Dir='DV221_V291.imesh/')
+		M(VID=234, Ver=182, Dir='DV234_V182.imesh/')
+		M(VID=235, Ver=182, Dir='DV235_V182.imesh/')
+		M(VID=236, Ver=182, Dir='DV236_V182.imesh/')
+		M(VID=237, Ver=182, Dir='DV237_V182.imesh/')
+		M(VID=238, Ver=182, Dir='DV238_V182.imesh/')
+		M(VID=239, Ver=182, Dir='DV239_V182.imesh/')
+		M(VID=240, Ver=182, Dir='DV240_V182.imesh/')
+		M(VID=301, Ver=300, Dir='DV301_V314.imesh/')
+		M(VID=323, Ver=300, Dir='DV323_V314.imesh/')
+		M(VID=324, Ver=300, Dir='DV324_V314.imesh/')
+		M(VID=325, Ver=300, Dir='DV325_V314.imesh/')
+		M(VID=326, Ver=300, Dir='DV326_V314.imesh/')
+		M(VID=327, Ver=300, Dir='DV327_V314.imesh/')
+		M(VID=328, Ver=300, Dir='DV328_V314.imesh/')
+		M(VID=329, Ver=300, Dir='DV329_V314.imesh/')
+		M(VID=330, Ver=300, Dir='DV330_V314.imesh/')
+		M(VID=331, Ver=300, Dir='DV331_V314.imesh/')
+	$end 'InitialMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			Vmap(182, 255, 278, 295, 300, 318)
+			MI(VID=119, Ver=182, Dir='DV119_MI0_V182.sd/')
+			MI(VID=221, Ver=278, Dir='DV221_MI0_V295.sd/')
+			MI(VID=234, Ver=182, Dir='DV234_MI0_V182.sd/')
+			MI(VID=235, Ver=182, Dir='DV235_MI0_V182.sd/')
+			MI(VID=236, Ver=182, Dir='DV236_MI0_V182.sd/')
+			MI(VID=237, Ver=182, Dir='DV237_MI0_V182.sd/')
+			MI(VID=238, Ver=182, Dir='DV238_MI0_V182.sd/')
+			MI(VID=239, Ver=182, Dir='DV239_MI0_V182.sd/')
+			MI(VID=240, Ver=182, Dir='DV240_MI0_V182.sd/')
+			MI(VID=301, Ver=300, Dir='DV301_MI0_V318.sd/')
+			MI(VID=323, Ver=300, Dir='DV323_MI0_V318.sd/')
+			MI(VID=324, Ver=300, Dir='DV324_MI0_V318.sd/')
+			MI(VID=325, Ver=300, Dir='DV325_MI0_V318.sd/')
+			MI(VID=326, Ver=300, Dir='DV326_MI0_V318.sd/')
+			MI(VID=327, Ver=300, Dir='DV327_MI0_V318.sd/')
+			MI(VID=328, Ver=300, Dir='DV328_MI0_V318.sd/')
+			MI(VID=329, Ver=300, Dir='DV329_MI0_V318.sd/')
+			MI(VID=330, Ver=300, Dir='DV330_MI0_V318.sd/')
+			MI(VID=331, Ver=300, Dir='DV331_MI0_V318.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock4'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock4'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'20mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock67'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'20mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock68'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'23mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock69'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'23mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock70'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock65'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock66'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'29mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock71'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'29mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock72'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'32mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock73'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'32mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=300)'='SolutionBlock74'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'0A\\\' I2=\\\'1A\\\' I3=\\\'0A\\\' I4=\\\'-1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock57'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'0A\\\' I3=\\\'-1A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock56'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'0A\\\' I3=\\\'0A\\\' I4=\\\'0A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=278)'='SolutionBlock61'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'22mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock50'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock51'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'0deg\\\' ry=\\\'3deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock55'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'26mm\\\' rx=\\\'3deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock54'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'30mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock52'
+	'SolutionKey(SimSetup=43, Instance=\'I1=\\\'1A\\\' I2=\\\'1A\\\' I3=\\\'1A\\\' I4=\\\'1A\\\' px=\\\'0mm\\\' py=\\\'0mm\\\' pz=\\\'34mm\\\' rx=\\\'0deg\\\' ry=\\\'0deg\\\'\', Solution=-3, VersionID=182)'='SolutionBlock53'
+	'SolutionKey(SimSetup=43, Instance=\'SetupDefinition\', Solution=-1, VersionID=182)'='SolutionBlock27'
+	'SolutionKey(SimSetup=43, Instance=\'SetupDefinition\', Solution=-1, VersionID=278)'='SolutionBlock60'
+	'SolutionKey(SimSetup=43, Instance=\'SetupDefinition\', Solution=-1, VersionID=300)'='SolutionBlock64'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=44, VersionID=182)'='SolutionBlock25'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=44, VersionID=278)'='SolutionBlock58'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=44, VersionID=300)'='SolutionBlock62'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=45, VersionID=182)'='SolutionBlock26'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=45, VersionID=278)'='SolutionBlock59'
+	'SolutionKey(SimSetup=43, Instance=\'SolutionDefinition\', Solution=45, VersionID=300)'='SolutionBlock63'
+$end 'BlockMapName'
+$begin 'SolutionBlock58'
+	SolutionName='AdaptivePass'
+	SolutionID=44
+	V=278
+	$begin 'States'
+		F(VID=221, Ver=278)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'PAR'
+		NextUniqueID=277
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=266
+			Vmap(19, 262, 266, 273)
+			PAR(VID=119, Ver=19, File='DV119_SOL44_PAR0_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL44_PAR0_V273.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL44_PAR0_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL44_PAR0_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL44_PAR0_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL44_PAR0_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL44_PAR0_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL44_PAR0_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL44_PAR0_V19.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=271
+			Vmap(258, 263, 271, 274)
+			PAR(VID=221, Ver=271, File='DV221_SOL44_PAR1_V274.sd')
+			PAR(VID=240, Ver=258, File='DV240_SOL44_PAR1_V258.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			Ver=272
+			Vmap(259, 264, 272, 275)
+			PAR(VID=221, Ver=272, File='DV221_SOL44_PAR2_V275.sd')
+			PAR(VID=240, Ver=259, File='DV240_SOL44_PAR2_V259.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			Ver=266
+			Vmap(19, 265, 266, 276)
+			PAR(VID=119, Ver=19, File='DV119_SOL44_PAR3_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL44_PAR3_V276.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL44_PAR3_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL44_PAR3_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL44_PAR3_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL44_PAR3_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL44_PAR3_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL44_PAR3_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL44_PAR3_V19.sd')
+		$end 'SubData'
+	$end 'PAR'
+	$begin 'PD'
+		NextUniqueID=69
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=57
+			Vmap(43, 55, 57, 58)
+			PD(VID=119, Ver=43, File='DV119_SOL44_PD0_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL44_PD0_V58.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL44_PD0_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL44_PD0_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL44_PD0_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL44_PD0_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL44_PD0_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL44_PD0_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL44_PD0_V43.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=57
+			Vmap(43, 56, 57, 59)
+			PD(VID=119, Ver=43, File='DV119_SOL44_PD1_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL44_PD1_V59.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL44_PD1_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL44_PD1_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL44_PD1_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL44_PD1_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL44_PD1_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL44_PD1_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL44_PD1_V43.sd')
+		$end 'SubData'
+	$end 'PD'
+	$begin 'NFSP'
+		$begin 'SubData'
+			ID=10
+			Vmap(182, 260, 278, 281)
+			NFSP(VID=119, Ver=182, File='DV119_SOL44_NFSP10_V182.sd')
+			NFSP(VID=221, Ver=278, File='DV221_SOL44_NFSP10_V281.sd')
+			NFSP(VID=234, Ver=182, File='DV234_SOL44_NFSP10_V182.sd')
+			NFSP(VID=235, Ver=182, File='DV235_SOL44_NFSP10_V182.sd')
+			NFSP(VID=236, Ver=182, File='DV236_SOL44_NFSP10_V182.sd')
+			NFSP(VID=237, Ver=182, File='DV237_SOL44_NFSP10_V182.sd')
+			NFSP(VID=238, Ver=182, File='DV238_SOL44_NFSP10_V182.sd')
+			NFSP(VID=239, Ver=182, File='DV239_SOL44_NFSP10_V182.sd')
+			NFSP(VID=240, Ver=182, File='DV240_SOL44_NFSP10_V182.sd')
+		$end 'SubData'
+	$end 'NFSP'
+$end 'SolutionBlock58'
+$begin 'SolutionBlock59'
+	SolutionName='LastAdaptive'
+	SolutionID=45
+	V=278
+	$begin 'States'
+		F(VID=221, Ver=278)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'Fields'
+		Vmap(182, 261, 278, 287)
+		IDDblMap(87, -1)
+		$begin 'DataMap'
+			VID=119
+			Ver=182
+			Field(DblID=87, Dir='DV119_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=221
+			Ver=278
+			Field(DblID=87, Dir='DV221_SOL45_V287.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=234
+			Ver=182
+			Field(DblID=87, Dir='DV234_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=235
+			Ver=182
+			Field(DblID=87, Dir='DV235_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=236
+			Ver=182
+			Field(DblID=87, Dir='DV236_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=237
+			Ver=182
+			Field(DblID=87, Dir='DV237_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=238
+			Ver=182
+			Field(DblID=87, Dir='DV238_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=239
+			Ver=182
+			Field(DblID=87, Dir='DV239_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=240
+			Ver=182
+			Field(DblID=87, Dir='DV240_SOL45_V182.Field87/')
+		$end 'DataMap'
+	$end 'Fields'
+	$begin 'PAR'
+		NextUniqueID=277
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=266
+			Vmap(19, 262, 266, 273)
+			PAR(VID=119, Ver=19, File='DV119_SOL45_PAR0_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL45_PAR0_V273.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL45_PAR0_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL45_PAR0_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL45_PAR0_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL45_PAR0_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL45_PAR0_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL45_PAR0_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL45_PAR0_V19.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=271
+			Vmap(258, 263, 271, 274)
+			PAR(VID=221, Ver=271, File='DV221_SOL45_PAR1_V274.sd')
+			PAR(VID=240, Ver=258, File='DV240_SOL45_PAR1_V258.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			Ver=272
+			Vmap(259, 264, 272, 275)
+			PAR(VID=221, Ver=272, File='DV221_SOL45_PAR2_V275.sd')
+			PAR(VID=240, Ver=259, File='DV240_SOL45_PAR2_V259.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			Ver=266
+			Vmap(19, 265, 266, 276)
+			PAR(VID=119, Ver=19, File='DV119_SOL45_PAR3_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL45_PAR3_V276.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL45_PAR3_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL45_PAR3_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL45_PAR3_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL45_PAR3_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL45_PAR3_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL45_PAR3_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL45_PAR3_V19.sd')
+		$end 'SubData'
+	$end 'PAR'
+	$begin 'PD'
+		NextUniqueID=69
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=57
+			Vmap(43, 55, 57, 58)
+			PD(VID=119, Ver=43, File='DV119_SOL45_PD0_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL45_PD0_V58.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL45_PD0_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL45_PD0_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL45_PD0_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL45_PD0_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL45_PD0_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL45_PD0_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL45_PD0_V43.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=57
+			Vmap(43, 56, 57, 59)
+			PD(VID=119, Ver=43, File='DV119_SOL45_PD1_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL45_PD1_V59.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL45_PD1_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL45_PD1_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL45_PD1_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL45_PD1_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL45_PD1_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL45_PD1_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL45_PD1_V43.sd')
+		$end 'SubData'
+	$end 'PD'
+$end 'SolutionBlock59'
+$begin 'SolutionBlock60'
+	SimSetupID=43
+	SimSetupName='Setup1'
+	VersionID=278
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		Vmap(182, 255, 278, 292)
+		IDDblMap(85, -1)
+		$begin 'DataMap'
+			VID=119
+			Ver=182
+			M(DblID=85, Dir='DV119_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=221
+			Ver=278
+			M(DblID=85, Dir='DV221_S43_V292.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=234
+			Ver=182
+			M(DblID=85, Dir='DV234_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=235
+			Ver=182
+			M(DblID=85, Dir='DV235_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=236
+			Ver=182
+			M(DblID=85, Dir='DV236_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=237
+			Ver=182
+			M(DblID=85, Dir='DV237_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=238
+			Ver=182
+			M(DblID=85, Dir='DV238_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=239
+			Ver=182
+			M(DblID=85, Dir='DV239_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=240
+			Ver=182
+			M(DblID=85, Dir='DV240_S43_V182.cmesh85/')
+		$end 'DataMap'
+	$end 'CurrMeshes'
+	$begin 'MeshOps'
+		OPS(VID=119, Ver=182, ID=0)
+		OPS(VID=221, Ver=278, ID=0)
+		OPS(VID=234, Ver=182, ID=0)
+		OPS(VID=235, Ver=182, ID=0)
+		OPS(VID=236, Ver=182, ID=0)
+		OPS(VID=237, Ver=182, ID=0)
+		OPS(VID=238, Ver=182, ID=0)
+		OPS(VID=239, Ver=182, ID=0)
+		OPS(VID=240, Ver=182, ID=0)
+	$end 'MeshOps'
+	$begin 'LastPassNumbers'
+		LP(VID=119, Ver=182, P=7)
+		LP(VID=221, Ver=278, P=3)
+		LP(VID=234, Ver=182, P=8)
+		LP(VID=235, Ver=182, P=7)
+		LP(VID=236, Ver=182, P=8)
+		LP(VID=237, Ver=182, P=7)
+		LP(VID=238, Ver=182, P=8)
+		LP(VID=239, Ver=182, P=7)
+		LP(VID=240, Ver=182, P=8)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		Vmap(182, 258, 278, 279)
+		P(VID=119, Ver=182, File='DV119_S43_V182.profile')
+		P(VID=221, Ver=278, File='DV221_S43_V279.profile')
+		P(VID=234, Ver=182, File='DV234_S43_V182.profile')
+		P(VID=235, Ver=182, File='DV235_S43_V182.profile')
+		P(VID=236, Ver=182, File='DV236_S43_V182.profile')
+		P(VID=237, Ver=182, File='DV237_S43_V182.profile')
+		P(VID=238, Ver=182, File='DV238_S43_V182.profile')
+		P(VID=239, Ver=182, File='DV239_S43_V182.profile')
+		P(VID=240, Ver=182, File='DV240_S43_V182.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			Vmap(182, 259, 278, 299)
+			MI(VID=119, Ver=182, Dir='DV119_S43_MI0_V182.sd/')
+			MI(VID=221, Ver=278, Dir='DV221_S43_MI0_V299.sd/')
+			MI(VID=234, Ver=182, Dir='DV234_S43_MI0_V182.sd/')
+			MI(VID=235, Ver=182, Dir='DV235_S43_MI0_V182.sd/')
+			MI(VID=236, Ver=182, Dir='DV236_S43_MI0_V182.sd/')
+			MI(VID=237, Ver=182, Dir='DV237_S43_MI0_V182.sd/')
+			MI(VID=238, Ver=182, Dir='DV238_S43_MI0_V182.sd/')
+			MI(VID=239, Ver=182, Dir='DV239_S43_MI0_V182.sd/')
+			MI(VID=240, Ver=182, Dir='DV240_S43_MI0_V182.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock60'
+$begin 'SolutionBlock61'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(0.29876, N/A)', te=0.002656716790512753, tet=36623, p=1, ee=0.2987629529824201)
+	c(de_ee='(0.044893, 0.16738)', te=0.002652269956268407, tet=47613, p=2, ee=0.04489273358002316, de=0.1673808160593447)
+	c(de_ee='(0.01863, 0.034315)', te=0.002651359832963608, tet=61902, p=3, ee=0.0186301905857289, de=0.03431488196169098)
+$end 'SolutionBlock61'
+$begin 'SolutionBlock62'
+	SolutionName='AdaptivePass'
+	SolutionID=44
+	V=300
+	$begin 'States'
+		F(VID=301, Ver=300)
+		F(VID=323, Ver=300)
+		F(VID=324, Ver=300)
+		F(VID=325, Ver=300)
+		F(VID=326, Ver=300)
+		F(VID=327, Ver=300)
+		F(VID=328, Ver=300)
+		F(VID=329, Ver=300)
+		F(VID=330, Ver=300)
+		F(VID=331, Ver=300)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'PAR'
+		NextUniqueID=362
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=277
+			Vmap(19, 262, 266, 273, 277, 284)
+			PAR(VID=119, Ver=19, File='DV119_SOL44_PAR0_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL44_PAR0_V273.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL44_PAR0_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL44_PAR0_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL44_PAR0_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL44_PAR0_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL44_PAR0_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL44_PAR0_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL44_PAR0_V19.sd')
+			PAR(VID=301, Ver=277, File='DV301_SOL44_PAR0_V284.sd')
+			PAR(VID=323, Ver=277, File='DV323_SOL44_PAR0_V284.sd')
+			PAR(VID=324, Ver=277, File='DV324_SOL44_PAR0_V284.sd')
+			PAR(VID=325, Ver=277, File='DV325_SOL44_PAR0_V284.sd')
+			PAR(VID=326, Ver=277, File='DV326_SOL44_PAR0_V284.sd')
+			PAR(VID=327, Ver=277, File='DV327_SOL44_PAR0_V284.sd')
+			PAR(VID=328, Ver=277, File='DV328_SOL44_PAR0_V284.sd')
+			PAR(VID=329, Ver=277, File='DV329_SOL44_PAR0_V284.sd')
+			PAR(VID=330, Ver=277, File='DV330_SOL44_PAR0_V284.sd')
+			PAR(VID=331, Ver=277, File='DV331_SOL44_PAR0_V284.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			Ver=357
+			Vmap(259, 264, 272, 275, 283, 286, 293, 295, 301, 303, 309, 311, 317, 319, 325, 327, 333, 335, 341, 343, 349, 351, 357, 359)
+			PAR(VID=221, Ver=272, File='DV221_SOL44_PAR2_V275.sd')
+			PAR(VID=240, Ver=259, File='DV240_SOL44_PAR2_V259.sd')
+			PAR(VID=301, Ver=283, File='DV301_SOL44_PAR2_V286.sd')
+			PAR(VID=323, Ver=293, File='DV323_SOL44_PAR2_V295.sd')
+			PAR(VID=324, Ver=301, File='DV324_SOL44_PAR2_V303.sd')
+			PAR(VID=325, Ver=309, File='DV325_SOL44_PAR2_V311.sd')
+			PAR(VID=326, Ver=317, File='DV326_SOL44_PAR2_V319.sd')
+			PAR(VID=327, Ver=325, File='DV327_SOL44_PAR2_V327.sd')
+			PAR(VID=328, Ver=333, File='DV328_SOL44_PAR2_V335.sd')
+			PAR(VID=329, Ver=341, File='DV329_SOL44_PAR2_V343.sd')
+			PAR(VID=330, Ver=349, File='DV330_SOL44_PAR2_V351.sd')
+			PAR(VID=331, Ver=357, File='DV331_SOL44_PAR2_V359.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			Ver=277
+			Vmap(19, 265, 266, 276, 277, 287)
+			PAR(VID=119, Ver=19, File='DV119_SOL44_PAR3_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL44_PAR3_V276.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL44_PAR3_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL44_PAR3_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL44_PAR3_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL44_PAR3_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL44_PAR3_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL44_PAR3_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL44_PAR3_V19.sd')
+			PAR(VID=301, Ver=277, File='DV301_SOL44_PAR3_V287.sd')
+			PAR(VID=323, Ver=277, File='DV323_SOL44_PAR3_V287.sd')
+			PAR(VID=324, Ver=277, File='DV324_SOL44_PAR3_V287.sd')
+			PAR(VID=325, Ver=277, File='DV325_SOL44_PAR3_V287.sd')
+			PAR(VID=326, Ver=277, File='DV326_SOL44_PAR3_V287.sd')
+			PAR(VID=327, Ver=277, File='DV327_SOL44_PAR3_V287.sd')
+			PAR(VID=328, Ver=277, File='DV328_SOL44_PAR3_V287.sd')
+			PAR(VID=329, Ver=277, File='DV329_SOL44_PAR3_V287.sd')
+			PAR(VID=330, Ver=277, File='DV330_SOL44_PAR3_V287.sd')
+			PAR(VID=331, Ver=277, File='DV331_SOL44_PAR3_V287.sd')
+		$end 'SubData'
+	$end 'PAR'
+	$begin 'PD'
+		NextUniqueID=81
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=69
+			Vmap(43, 55, 57, 58, 69, 70)
+			PD(VID=119, Ver=43, File='DV119_SOL44_PD0_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL44_PD0_V58.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL44_PD0_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL44_PD0_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL44_PD0_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL44_PD0_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL44_PD0_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL44_PD0_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL44_PD0_V43.sd')
+			PD(VID=301, Ver=69, File='DV301_SOL44_PD0_V70.sd')
+			PD(VID=323, Ver=69, File='DV323_SOL44_PD0_V70.sd')
+			PD(VID=324, Ver=69, File='DV324_SOL44_PD0_V70.sd')
+			PD(VID=325, Ver=69, File='DV325_SOL44_PD0_V70.sd')
+			PD(VID=326, Ver=69, File='DV326_SOL44_PD0_V70.sd')
+			PD(VID=327, Ver=69, File='DV327_SOL44_PD0_V70.sd')
+			PD(VID=328, Ver=69, File='DV328_SOL44_PD0_V70.sd')
+			PD(VID=329, Ver=69, File='DV329_SOL44_PD0_V70.sd')
+			PD(VID=330, Ver=69, File='DV330_SOL44_PD0_V70.sd')
+			PD(VID=331, Ver=69, File='DV331_SOL44_PD0_V70.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=69
+			Vmap(43, 56, 57, 59, 69, 71)
+			PD(VID=119, Ver=43, File='DV119_SOL44_PD1_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL44_PD1_V59.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL44_PD1_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL44_PD1_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL44_PD1_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL44_PD1_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL44_PD1_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL44_PD1_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL44_PD1_V43.sd')
+			PD(VID=301, Ver=69, File='DV301_SOL44_PD1_V71.sd')
+			PD(VID=323, Ver=69, File='DV323_SOL44_PD1_V71.sd')
+			PD(VID=324, Ver=69, File='DV324_SOL44_PD1_V71.sd')
+			PD(VID=325, Ver=69, File='DV325_SOL44_PD1_V71.sd')
+			PD(VID=326, Ver=69, File='DV326_SOL44_PD1_V71.sd')
+			PD(VID=327, Ver=69, File='DV327_SOL44_PD1_V71.sd')
+			PD(VID=328, Ver=69, File='DV328_SOL44_PD1_V71.sd')
+			PD(VID=329, Ver=69, File='DV329_SOL44_PD1_V71.sd')
+			PD(VID=330, Ver=69, File='DV330_SOL44_PD1_V71.sd')
+			PD(VID=331, Ver=69, File='DV331_SOL44_PD1_V71.sd')
+		$end 'SubData'
+	$end 'PD'
+	$begin 'NFSP'
+		$begin 'SubData'
+			ID=10
+			Vmap(182, 260, 278, 281, 300, 304)
+			NFSP(VID=119, Ver=182, File='DV119_SOL44_NFSP10_V182.sd')
+			NFSP(VID=221, Ver=278, File='DV221_SOL44_NFSP10_V281.sd')
+			NFSP(VID=234, Ver=182, File='DV234_SOL44_NFSP10_V182.sd')
+			NFSP(VID=235, Ver=182, File='DV235_SOL44_NFSP10_V182.sd')
+			NFSP(VID=236, Ver=182, File='DV236_SOL44_NFSP10_V182.sd')
+			NFSP(VID=237, Ver=182, File='DV237_SOL44_NFSP10_V182.sd')
+			NFSP(VID=238, Ver=182, File='DV238_SOL44_NFSP10_V182.sd')
+			NFSP(VID=239, Ver=182, File='DV239_SOL44_NFSP10_V182.sd')
+			NFSP(VID=240, Ver=182, File='DV240_SOL44_NFSP10_V182.sd')
+			NFSP(VID=301, Ver=300, File='DV301_SOL44_NFSP10_V304.sd')
+			NFSP(VID=323, Ver=300, File='DV323_SOL44_NFSP10_V304.sd')
+			NFSP(VID=324, Ver=300, File='DV324_SOL44_NFSP10_V304.sd')
+			NFSP(VID=325, Ver=300, File='DV325_SOL44_NFSP10_V304.sd')
+			NFSP(VID=326, Ver=300, File='DV326_SOL44_NFSP10_V304.sd')
+			NFSP(VID=327, Ver=300, File='DV327_SOL44_NFSP10_V304.sd')
+			NFSP(VID=328, Ver=300, File='DV328_SOL44_NFSP10_V304.sd')
+			NFSP(VID=329, Ver=300, File='DV329_SOL44_NFSP10_V304.sd')
+			NFSP(VID=330, Ver=300, File='DV330_SOL44_NFSP10_V304.sd')
+			NFSP(VID=331, Ver=300, File='DV331_SOL44_NFSP10_V304.sd')
+		$end 'SubData'
+	$end 'NFSP'
+$end 'SolutionBlock62'
+$begin 'SolutionBlock63'
+	SolutionName='LastAdaptive'
+	SolutionID=45
+	V=300
+	$begin 'States'
+		F(VID=301, Ver=300)
+		F(VID=323, Ver=300)
+		F(VID=324, Ver=300)
+		F(VID=325, Ver=300)
+		F(VID=326, Ver=300)
+		F(VID=327, Ver=300)
+		F(VID=328, Ver=300)
+		F(VID=329, Ver=300)
+		F(VID=330, Ver=300)
+		F(VID=331, Ver=300)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'Fields'
+		Vmap(182, 261, 278, 287, 300, 310)
+		IDDblMap(87, -1)
+		$begin 'DataMap'
+			VID=119
+			Ver=182
+			Field(DblID=87, Dir='DV119_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=221
+			Ver=278
+			Field(DblID=87, Dir='DV221_SOL45_V287.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=234
+			Ver=182
+			Field(DblID=87, Dir='DV234_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=235
+			Ver=182
+			Field(DblID=87, Dir='DV235_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=236
+			Ver=182
+			Field(DblID=87, Dir='DV236_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=237
+			Ver=182
+			Field(DblID=87, Dir='DV237_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=238
+			Ver=182
+			Field(DblID=87, Dir='DV238_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=239
+			Ver=182
+			Field(DblID=87, Dir='DV239_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=240
+			Ver=182
+			Field(DblID=87, Dir='DV240_SOL45_V182.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=301
+			Ver=300
+			Field(DblID=87, Dir='DV301_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=323
+			Ver=300
+			Field(DblID=87, Dir='DV323_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=324
+			Ver=300
+			Field(DblID=87, Dir='DV324_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=325
+			Ver=300
+			Field(DblID=87, Dir='DV325_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=326
+			Ver=300
+			Field(DblID=87, Dir='DV326_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=327
+			Ver=300
+			Field(DblID=87, Dir='DV327_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=328
+			Ver=300
+			Field(DblID=87, Dir='DV328_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=329
+			Ver=300
+			Field(DblID=87, Dir='DV329_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=330
+			Ver=300
+			Field(DblID=87, Dir='DV330_SOL45_V310.Field87/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=331
+			Ver=300
+			Field(DblID=87, Dir='DV331_SOL45_V310.Field87/')
+		$end 'DataMap'
+	$end 'Fields'
+	$begin 'PAR'
+		NextUniqueID=362
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=277
+			Vmap(19, 262, 266, 273, 277, 284)
+			PAR(VID=119, Ver=19, File='DV119_SOL45_PAR0_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL45_PAR0_V273.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL45_PAR0_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL45_PAR0_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL45_PAR0_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL45_PAR0_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL45_PAR0_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL45_PAR0_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL45_PAR0_V19.sd')
+			PAR(VID=301, Ver=277, File='DV301_SOL45_PAR0_V284.sd')
+			PAR(VID=323, Ver=277, File='DV323_SOL45_PAR0_V284.sd')
+			PAR(VID=324, Ver=277, File='DV324_SOL45_PAR0_V284.sd')
+			PAR(VID=325, Ver=277, File='DV325_SOL45_PAR0_V284.sd')
+			PAR(VID=326, Ver=277, File='DV326_SOL45_PAR0_V284.sd')
+			PAR(VID=327, Ver=277, File='DV327_SOL45_PAR0_V284.sd')
+			PAR(VID=328, Ver=277, File='DV328_SOL45_PAR0_V284.sd')
+			PAR(VID=329, Ver=277, File='DV329_SOL45_PAR0_V284.sd')
+			PAR(VID=330, Ver=277, File='DV330_SOL45_PAR0_V284.sd')
+			PAR(VID=331, Ver=277, File='DV331_SOL45_PAR0_V284.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			Ver=357
+			Vmap(259, 264, 272, 275, 283, 286, 293, 295, 301, 303, 309, 311, 317, 319, 325, 327, 333, 335, 341, 343, 349, 351, 357, 359)
+			PAR(VID=221, Ver=272, File='DV221_SOL45_PAR2_V275.sd')
+			PAR(VID=240, Ver=259, File='DV240_SOL45_PAR2_V259.sd')
+			PAR(VID=301, Ver=283, File='DV301_SOL45_PAR2_V286.sd')
+			PAR(VID=323, Ver=293, File='DV323_SOL45_PAR2_V295.sd')
+			PAR(VID=324, Ver=301, File='DV324_SOL45_PAR2_V303.sd')
+			PAR(VID=325, Ver=309, File='DV325_SOL45_PAR2_V311.sd')
+			PAR(VID=326, Ver=317, File='DV326_SOL45_PAR2_V319.sd')
+			PAR(VID=327, Ver=325, File='DV327_SOL45_PAR2_V327.sd')
+			PAR(VID=328, Ver=333, File='DV328_SOL45_PAR2_V335.sd')
+			PAR(VID=329, Ver=341, File='DV329_SOL45_PAR2_V343.sd')
+			PAR(VID=330, Ver=349, File='DV330_SOL45_PAR2_V351.sd')
+			PAR(VID=331, Ver=357, File='DV331_SOL45_PAR2_V359.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			Ver=277
+			Vmap(19, 265, 266, 276, 277, 287)
+			PAR(VID=119, Ver=19, File='DV119_SOL45_PAR3_V19.sd')
+			PAR(VID=221, Ver=266, File='DV221_SOL45_PAR3_V276.sd')
+			PAR(VID=234, Ver=19, File='DV234_SOL45_PAR3_V19.sd')
+			PAR(VID=235, Ver=19, File='DV235_SOL45_PAR3_V19.sd')
+			PAR(VID=236, Ver=19, File='DV236_SOL45_PAR3_V19.sd')
+			PAR(VID=237, Ver=19, File='DV237_SOL45_PAR3_V19.sd')
+			PAR(VID=238, Ver=19, File='DV238_SOL45_PAR3_V19.sd')
+			PAR(VID=239, Ver=19, File='DV239_SOL45_PAR3_V19.sd')
+			PAR(VID=240, Ver=19, File='DV240_SOL45_PAR3_V19.sd')
+			PAR(VID=301, Ver=277, File='DV301_SOL45_PAR3_V287.sd')
+			PAR(VID=323, Ver=277, File='DV323_SOL45_PAR3_V287.sd')
+			PAR(VID=324, Ver=277, File='DV324_SOL45_PAR3_V287.sd')
+			PAR(VID=325, Ver=277, File='DV325_SOL45_PAR3_V287.sd')
+			PAR(VID=326, Ver=277, File='DV326_SOL45_PAR3_V287.sd')
+			PAR(VID=327, Ver=277, File='DV327_SOL45_PAR3_V287.sd')
+			PAR(VID=328, Ver=277, File='DV328_SOL45_PAR3_V287.sd')
+			PAR(VID=329, Ver=277, File='DV329_SOL45_PAR3_V287.sd')
+			PAR(VID=330, Ver=277, File='DV330_SOL45_PAR3_V287.sd')
+			PAR(VID=331, Ver=277, File='DV331_SOL45_PAR3_V287.sd')
+		$end 'SubData'
+	$end 'PAR'
+	$begin 'PD'
+		NextUniqueID=81
+		MoveBackwards=false
+		$begin 'SubData'
+			ID=0
+			Ver=69
+			Vmap(43, 55, 57, 58, 69, 70)
+			PD(VID=119, Ver=43, File='DV119_SOL45_PD0_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL45_PD0_V58.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL45_PD0_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL45_PD0_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL45_PD0_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL45_PD0_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL45_PD0_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL45_PD0_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL45_PD0_V43.sd')
+			PD(VID=301, Ver=69, File='DV301_SOL45_PD0_V70.sd')
+			PD(VID=323, Ver=69, File='DV323_SOL45_PD0_V70.sd')
+			PD(VID=324, Ver=69, File='DV324_SOL45_PD0_V70.sd')
+			PD(VID=325, Ver=69, File='DV325_SOL45_PD0_V70.sd')
+			PD(VID=326, Ver=69, File='DV326_SOL45_PD0_V70.sd')
+			PD(VID=327, Ver=69, File='DV327_SOL45_PD0_V70.sd')
+			PD(VID=328, Ver=69, File='DV328_SOL45_PD0_V70.sd')
+			PD(VID=329, Ver=69, File='DV329_SOL45_PD0_V70.sd')
+			PD(VID=330, Ver=69, File='DV330_SOL45_PD0_V70.sd')
+			PD(VID=331, Ver=69, File='DV331_SOL45_PD0_V70.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=1
+			Ver=69
+			Vmap(43, 56, 57, 59, 69, 71)
+			PD(VID=119, Ver=43, File='DV119_SOL45_PD1_V43.sd')
+			PD(VID=221, Ver=57, File='DV221_SOL45_PD1_V59.sd')
+			PD(VID=234, Ver=43, File='DV234_SOL45_PD1_V43.sd')
+			PD(VID=235, Ver=43, File='DV235_SOL45_PD1_V43.sd')
+			PD(VID=236, Ver=43, File='DV236_SOL45_PD1_V43.sd')
+			PD(VID=237, Ver=43, File='DV237_SOL45_PD1_V43.sd')
+			PD(VID=238, Ver=43, File='DV238_SOL45_PD1_V43.sd')
+			PD(VID=239, Ver=43, File='DV239_SOL45_PD1_V43.sd')
+			PD(VID=240, Ver=43, File='DV240_SOL45_PD1_V43.sd')
+			PD(VID=301, Ver=69, File='DV301_SOL45_PD1_V71.sd')
+			PD(VID=323, Ver=69, File='DV323_SOL45_PD1_V71.sd')
+			PD(VID=324, Ver=69, File='DV324_SOL45_PD1_V71.sd')
+			PD(VID=325, Ver=69, File='DV325_SOL45_PD1_V71.sd')
+			PD(VID=326, Ver=69, File='DV326_SOL45_PD1_V71.sd')
+			PD(VID=327, Ver=69, File='DV327_SOL45_PD1_V71.sd')
+			PD(VID=328, Ver=69, File='DV328_SOL45_PD1_V71.sd')
+			PD(VID=329, Ver=69, File='DV329_SOL45_PD1_V71.sd')
+			PD(VID=330, Ver=69, File='DV330_SOL45_PD1_V71.sd')
+			PD(VID=331, Ver=69, File='DV331_SOL45_PD1_V71.sd')
+		$end 'SubData'
+	$end 'PD'
+$end 'SolutionBlock63'
+$begin 'SolutionBlock64'
+	SimSetupID=43
+	SimSetupName='Setup1'
+	VersionID=300
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		Vmap(182, 255, 278, 292, 300, 315)
+		IDDblMap(85, -1)
+		$begin 'DataMap'
+			VID=119
+			Ver=182
+			M(DblID=85, Dir='DV119_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=221
+			Ver=278
+			M(DblID=85, Dir='DV221_S43_V292.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=234
+			Ver=182
+			M(DblID=85, Dir='DV234_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=235
+			Ver=182
+			M(DblID=85, Dir='DV235_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=236
+			Ver=182
+			M(DblID=85, Dir='DV236_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=237
+			Ver=182
+			M(DblID=85, Dir='DV237_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=238
+			Ver=182
+			M(DblID=85, Dir='DV238_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=239
+			Ver=182
+			M(DblID=85, Dir='DV239_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=240
+			Ver=182
+			M(DblID=85, Dir='DV240_S43_V182.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=301
+			Ver=300
+			M(DblID=85, Dir='DV301_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=323
+			Ver=300
+			M(DblID=85, Dir='DV323_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=324
+			Ver=300
+			M(DblID=85, Dir='DV324_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=325
+			Ver=300
+			M(DblID=85, Dir='DV325_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=326
+			Ver=300
+			M(DblID=85, Dir='DV326_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=327
+			Ver=300
+			M(DblID=85, Dir='DV327_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=328
+			Ver=300
+			M(DblID=85, Dir='DV328_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=329
+			Ver=300
+			M(DblID=85, Dir='DV329_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=330
+			Ver=300
+			M(DblID=85, Dir='DV330_S43_V315.cmesh85/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=331
+			Ver=300
+			M(DblID=85, Dir='DV331_S43_V315.cmesh85/')
+		$end 'DataMap'
+	$end 'CurrMeshes'
+	$begin 'MeshOps'
+		OPS(VID=119, Ver=182, ID=0)
+		OPS(VID=221, Ver=278, ID=0)
+		OPS(VID=234, Ver=182, ID=0)
+		OPS(VID=235, Ver=182, ID=0)
+		OPS(VID=236, Ver=182, ID=0)
+		OPS(VID=237, Ver=182, ID=0)
+		OPS(VID=238, Ver=182, ID=0)
+		OPS(VID=239, Ver=182, ID=0)
+		OPS(VID=240, Ver=182, ID=0)
+		OPS(VID=301, Ver=300, ID=0)
+		OPS(VID=323, Ver=300, ID=0)
+		OPS(VID=324, Ver=300, ID=0)
+		OPS(VID=325, Ver=300, ID=0)
+		OPS(VID=326, Ver=300, ID=0)
+		OPS(VID=327, Ver=300, ID=0)
+		OPS(VID=328, Ver=300, ID=0)
+		OPS(VID=329, Ver=300, ID=0)
+		OPS(VID=330, Ver=300, ID=0)
+		OPS(VID=331, Ver=300, ID=0)
+	$end 'MeshOps'
+	$begin 'LastPassNumbers'
+		LP(VID=119, Ver=182, P=7)
+		LP(VID=221, Ver=278, P=3)
+		LP(VID=234, Ver=182, P=8)
+		LP(VID=235, Ver=182, P=7)
+		LP(VID=236, Ver=182, P=8)
+		LP(VID=237, Ver=182, P=7)
+		LP(VID=238, Ver=182, P=8)
+		LP(VID=239, Ver=182, P=7)
+		LP(VID=240, Ver=182, P=8)
+		LP(VID=301, Ver=300, P=3)
+		LP(VID=323, Ver=300, P=3)
+		LP(VID=324, Ver=300, P=3)
+		LP(VID=325, Ver=300, P=3)
+		LP(VID=326, Ver=300, P=3)
+		LP(VID=327, Ver=300, P=3)
+		LP(VID=328, Ver=300, P=3)
+		LP(VID=329, Ver=300, P=3)
+		LP(VID=330, Ver=300, P=3)
+		LP(VID=331, Ver=300, P=3)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		Vmap(182, 258, 278, 279, 300, 302)
+		P(VID=119, Ver=182, File='DV119_S43_V182.profile')
+		P(VID=221, Ver=278, File='DV221_S43_V279.profile')
+		P(VID=234, Ver=182, File='DV234_S43_V182.profile')
+		P(VID=235, Ver=182, File='DV235_S43_V182.profile')
+		P(VID=236, Ver=182, File='DV236_S43_V182.profile')
+		P(VID=237, Ver=182, File='DV237_S43_V182.profile')
+		P(VID=238, Ver=182, File='DV238_S43_V182.profile')
+		P(VID=239, Ver=182, File='DV239_S43_V182.profile')
+		P(VID=240, Ver=182, File='DV240_S43_V182.profile')
+		P(VID=301, Ver=300, File='DV301_S43_V302.profile')
+		P(VID=323, Ver=300, File='DV323_S43_V302.profile')
+		P(VID=324, Ver=300, File='DV324_S43_V302.profile')
+		P(VID=325, Ver=300, File='DV325_S43_V302.profile')
+		P(VID=326, Ver=300, File='DV326_S43_V302.profile')
+		P(VID=327, Ver=300, File='DV327_S43_V302.profile')
+		P(VID=328, Ver=300, File='DV328_S43_V302.profile')
+		P(VID=329, Ver=300, File='DV329_S43_V302.profile')
+		P(VID=330, Ver=300, File='DV330_S43_V302.profile')
+		P(VID=331, Ver=300, File='DV331_S43_V302.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			Vmap(182, 259, 278, 299, 300, 322)
+			MI(VID=119, Ver=182, Dir='DV119_S43_MI0_V182.sd/')
+			MI(VID=221, Ver=278, Dir='DV221_S43_MI0_V299.sd/')
+			MI(VID=234, Ver=182, Dir='DV234_S43_MI0_V182.sd/')
+			MI(VID=235, Ver=182, Dir='DV235_S43_MI0_V182.sd/')
+			MI(VID=236, Ver=182, Dir='DV236_S43_MI0_V182.sd/')
+			MI(VID=237, Ver=182, Dir='DV237_S43_MI0_V182.sd/')
+			MI(VID=238, Ver=182, Dir='DV238_S43_MI0_V182.sd/')
+			MI(VID=239, Ver=182, Dir='DV239_S43_MI0_V182.sd/')
+			MI(VID=240, Ver=182, Dir='DV240_S43_MI0_V182.sd/')
+			MI(VID=301, Ver=300, Dir='DV301_S43_MI0_V322.sd/')
+			MI(VID=323, Ver=300, Dir='DV323_S43_MI0_V322.sd/')
+			MI(VID=324, Ver=300, Dir='DV324_S43_MI0_V322.sd/')
+			MI(VID=325, Ver=300, Dir='DV325_S43_MI0_V322.sd/')
+			MI(VID=326, Ver=300, Dir='DV326_S43_MI0_V322.sd/')
+			MI(VID=327, Ver=300, Dir='DV327_S43_MI0_V322.sd/')
+			MI(VID=328, Ver=300, Dir='DV328_S43_MI0_V322.sd/')
+			MI(VID=329, Ver=300, Dir='DV329_S43_MI0_V322.sd/')
+			MI(VID=330, Ver=300, Dir='DV330_S43_MI0_V322.sd/')
+			MI(VID=331, Ver=300, Dir='DV331_S43_MI0_V322.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock64'
+$begin 'SolutionBlock65'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.582, N/A)', te=1.288520358447983, tet=36623, p=1, ee=1.58203195422064)
+	c(de_ee='(0.49389, 0.49672)', te=1.294920652706157, tet=47614, p=2, ee=0.4938854079859152, de=0.4967165800843433)
+	c(de_ee='(0.24262, 0.24402)', te=1.298080565601653, tet=61902, p=3, ee=0.2426178048709721, de=0.244023669627333)
+$end 'SolutionBlock65'
+$begin 'SolutionBlock66'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.5166, N/A)', te=1.288215709079543, tet=36863, p=1, ee=1.516621112292337)
+	c(de_ee='(0.4441, 0.47965)', te=1.294394605649235, tet=47929, p=2, ee=0.4440990033232419, de=0.4796476650721547)
+	c(de_ee='(0.22213, 0.1818)', te=1.296747871304943, tet=62315, p=3, ee=0.2221300058613792, de=0.181804346637179)
+$end 'SolutionBlock66'
+$begin 'SolutionBlock67'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.7541, N/A)', te=1.282941368602528, tet=36400, p=1, ee=1.754125651303798)
+	c(de_ee='(0.42511, 0.79834)', te=1.293183592386677, tet=47326, p=2, ee=0.4251089881060844, de=0.798339194199141)
+	c(de_ee='(0.21111, 0.2553)', te=1.296485049298134, tet=61529, p=3, ee=0.2111065481776331, de=0.2552968450028387)
+$end 'SolutionBlock67'
+$begin 'SolutionBlock68'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.5412, N/A)', te=1.287661102786916, tet=36020, p=1, ee=1.541203840977671)
+	c(de_ee='(0.44181, 0.54229)', te=1.294643947123512, tet=46833, p=2, ee=0.4418055453645297, de=0.5422889859360071)
+	c(de_ee='(0.2172, 0.26417)', te=1.298064031290485, tet=60887, p=3, ee=0.2171981822066957, de=0.2641717960039743)
+$end 'SolutionBlock68'
+$begin 'SolutionBlock69'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.4573, N/A)', te=1.284599660858078, tet=36725, p=1, ee=1.457271171848017)
+	c(de_ee='(0.42954, 0.53452)', te=1.291466096726913, tet=47741, p=2, ee=0.4295381900858862, de=0.5345195143713856)
+	c(de_ee='(0.21891, 0.32004)', te=1.295599295317417, tet=62068, p=3, ee=0.2189081849338563, de=0.3200392639790831)
+$end 'SolutionBlock69'
+$begin 'SolutionBlock70'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.2479, N/A)', te=1.286335417882873, tet=36319, p=1, ee=1.247919764399585)
+	c(de_ee='(0.43516, 0.55087)', te=1.293421406025631, tet=47220, p=2, ee=0.4351637438807906, de=0.5508662860594019)
+	c(de_ee='(0.22418, 0.2506)', te=1.296662676656084, tet=61390, p=3, ee=0.2241757788360167, de=0.2505966435496206)
+$end 'SolutionBlock70'
+$begin 'SolutionBlock71'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.6486, N/A)', te=1.284704719579675, tet=37082, p=1, ee=1.648595212696021)
+	c(de_ee='(0.44296, 0.6508)', te=1.29306562748367, tet=48210, p=2, ee=0.4429567334998318, de=0.6508038599507612)
+	c(de_ee='(0.22709, 0.24963)', te=1.296293562230976, tet=62681, p=3, ee=0.2270940043004984, de=0.2496342551141941)
+$end 'SolutionBlock71'
+$begin 'SolutionBlock72'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.5517, N/A)', te=1.285314060584382, tet=36697, p=1, ee=1.551710975905849)
+	c(de_ee='(0.48172, 0.59027)', te=1.292900859620849, tet=47713, p=2, ee=0.4817190244715087, de=0.590268111827643)
+	c(de_ee='(0.2413, 0.21309)', te=1.295655867062892, tet=62034, p=3, ee=0.2412990169979885, de=0.2130872929306746)
+$end 'SolutionBlock72'
+$begin 'SolutionBlock73'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.6854, N/A)', te=1.284501781304532, tet=36601, p=1, ee=1.685373116714873)
+	c(de_ee='(0.44399, 0.66405)', te=1.293031533753353, tet=47587, p=2, ee=0.4439918075155725, de=0.664051430131788)
+	c(de_ee='(0.23308, 0.23906)', te=1.296122603924778, tet=61873, p=3, ee=0.2330841106552864, de=0.2390560547624428)
+$end 'SolutionBlock73'
+$begin 'SolutionBlock74'
+	ConvSetupName='ms'
+	MaxPasses='6'
+	MinPasses='3'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(de_ee='(1.5627, N/A)', te=1.283979317869967, tet=36913, p=1, ee=1.56265010719389)
+	c(de_ee='(0.44417, 0.62495)', te=1.292003500156407, tet=47991, p=2, ee=0.4441749872515847, de=0.6249463815158629)
+	c(de_ee='(0.21919, 0.27608)', te=1.295570471606065, tet=62394, p=3, ee=0.2191949444737053, de=0.2760806336225678)
+$end 'SolutionBlock74'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              

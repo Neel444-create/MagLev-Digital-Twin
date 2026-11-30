@@ -1,0 +1,18 @@
+DesignVariation : I1='1A' I2='0A' I3='0A' I4='0A' px='-0.103950044447mm' py='-1.3559349835400001mm' pz='29.708154803100001mm' rx='-5.3853903688100004deg' ry='5.2388612272800001deg'
+Setup : Setup1
+
+==================
+Number of Passes
+Completed : 3
+Maximum   : 6
+Minimum   : 2
+==================
+Criterion : Energy Error/Delta Energy (%)
+Target    : (0.5, 0.5)
+Current   : (0.24706, 0.28313)
+==================
+Pass|# Tetrahedra|Total Energy (J)|Energy Error (%)|Delta Energy (%)|
+   1|       36443|          1.2858|          1.5839|             N/A|
+   2|       47381|          1.2942|         0.47394|         0.65646|
+   3|       61600|          1.2979|         0.24706|         0.28313|
+
